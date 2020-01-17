@@ -7,3 +7,6 @@
 * [浏览数据](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%B5%8F%E8%A7%88%E6%95%B0%E6%8D%AE)
 
 ## 文档API
+* [读写文件](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%96%87%E6%A1%A3API)
+* [Index API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Index-API)
+* [Get API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Get-API)
