@@ -2,6 +2,7 @@ Delete API允许根据ID来从特定索引中删除类型化的JSON文档。以�
 
     DELETE /twitter/tweet/1
 上面删除操作的结果是：
+
 	{
 		"_shards" : {
 			"total" : 2,
