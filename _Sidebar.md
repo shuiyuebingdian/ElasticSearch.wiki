@@ -10,3 +10,8 @@
 * [读写文件](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%96%87%E6%A1%A3API)
 * [Index API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Index-API)
 * [Get API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Get-API)
+* [Delete API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Delete-API)
+* [用Query API删除](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E7%94%A8Query-API%E5%88%A0%E9%99%A4)
+* [Update API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Update-API)
+* [Update By Query API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Update-By-Query-API)
+* [Multi Get API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Multi-Get-API)
