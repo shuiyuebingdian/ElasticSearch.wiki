@@ -20,4 +20,5 @@
 
 ## 搜索API
 * [Search APIs](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Search-APIs)
-* 
+* [搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%90%9C%E7%B4%A2)
+* [URI 搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/URI-%E6%90%9C%E7%B4%A2)
