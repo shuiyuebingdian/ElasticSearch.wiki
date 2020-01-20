@@ -17,3 +17,7 @@
 * [Multi Get API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Multi-Get-API)
 * [批量API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%89%B9%E9%87%8FAPI)
 * [重新 索引API](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E9%87%8D%E6%96%B0-%E7%B4%A2%E5%BC%95API)
+
+## 搜索API
+* [Search APIs](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Search-APIs)
+* 
