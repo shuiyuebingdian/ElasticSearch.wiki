@@ -22,3 +22,6 @@
 * [Search APIs](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Search-APIs)
 * [搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%90%9C%E7%B4%A2)
 * [URI 搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/URI-%E6%90%9C%E7%B4%A2)
+* [请求正文搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E8%AF%B7%E6%B1%82%E6%AD%A3%E6%96%87%E6%90%9C%E7%B4%A2)
+    * [Query](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Query)
+    * 
