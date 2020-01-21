@@ -24,4 +24,9 @@
 * [URI 搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/URI-%E6%90%9C%E7%B4%A2)
 * [请求正文搜索](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E8%AF%B7%E6%B1%82%E6%AD%A3%E6%96%87%E6%90%9C%E7%B4%A2)
     * [Query](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Query)
-    * 
+    * [From Size](https://github.com/shuiyuebingdian/ElasticSearch/wiki/From---Size)
+    * [排序](https://github.com/shuiyuebingdian/ElasticSearch/wiki/%E6%8E%92%E5%BA%8F)
+    * [Source filtering](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Source-filtering)
+    * [Stored Fields](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Stored-Fields)
+    * [Script Fields](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Script-Fields)
+    * [Doc value Fields](https://github.com/shuiyuebingdian/ElasticSearch/wiki/Doc-value-Fields)
